@@ -1,0 +1,1 @@
+Will use google firebase to store bettings odds, of fighters instead of making API calls
